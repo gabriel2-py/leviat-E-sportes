@@ -1,0 +1,337 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080d18;
+    background-image:
+        linear-gradient(
+            rgba(5, 10, 20, 0.90),
+            rgba(5, 10, 20, 0.96)
+        ),
+        url("images.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+    font-family: Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    text-align: center;
+    padding: 45px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #07152b,
+        #102f59,
+        #07152b
+    );
+
+    border-bottom: 3px solid #48cfff;
+}
+
+.cabecalho h1 {
+    font-size: 48px;
+    letter-spacing: 8px;
+    color: #80dcff;
+}
+
+.cabecalho p {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #b5dff5;
+}
+
+
+/* MENU */
+
+.menu {
+    background-color: #101b2c;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    padding: 18px;
+    gap: 30px;
+
+    border-bottom: 1px solid #29496a;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #55cfff;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+
+/* DESTAQUE */
+
+.destaque {
+    text-align: center;
+
+    padding: 90px 20px;
+
+    background: linear-gradient(
+        rgba(5, 15, 30, 0.7),
+        rgba(5, 15, 30, 0.9)
+    );
+
+    border: 1px solid #28517a;
+    border-radius: 12px;
+
+    margin-bottom: 35px;
+}
+
+.destaque h2 {
+    font-size: 55px;
+    color: #65d4ff;
+    letter-spacing: 8px;
+}
+
+.destaque p {
+    margin: 15px auto 25px;
+    max-width: 600px;
+}
+
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+
+    background-color: #147eb5;
+    color: white;
+
+    padding: 12px 25px;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #55cfff;
+    color: #07152b;
+    transform: translateY(-3px);
+}
+
+
+/* SEÇÕES */
+
+.secao {
+    background-color: rgba(13, 25, 43, 0.92);
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    border-radius: 10px;
+    border-left: 4px solid #42c9ff;
+}
+
+.secao h2 {
+    color: #65d4ff;
+    margin-bottom: 20px;
+}
+
+.secao p {
+    margin-bottom: 12px;
+}
+
+
+/* CARTÕES */
+
+.cartoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cartao {
+    flex: 1;
+    min-width: 220px;
+
+    background-color: #172a43;
+
+    padding: 25px;
+    border-radius: 8px;
+
+    border: 1px solid #29496a;
+
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    border-color: #55cfff;
+}
+
+.cartao h3 {
+    color: #65d4ff;
+    margin-bottom: 12px;
+}
+
+.cartao p {
+    margin-bottom: 20px;
+}
+
+.cartao a,
+.informacoes a {
+    color: #65d4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cartao a:hover,
+.informacoes a:hover {
+    text-decoration: underline;
+}
+
+
+/* VÍDEO */
+
+.video-container {
+    position: relative;
+
+    width: 100%;
+    max-width: 750px;
+
+    aspect-ratio: 16 / 9;
+
+    margin: 20px auto 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    background-color: #101b2c;
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    border-radius: 10px;
+    border: 1px solid #29496a;
+}
+
+.informacoes h2 {
+    color: #65d4ff;
+    margin-bottom: 15px;
+}
+
+.informacoes p {
+    margin-bottom: 10px;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+
+    padding: 35px 20px;
+
+    background-color: #050a13;
+
+    border-top: 2px solid #42c9ff;
+}
+
+footer h2 {
+    color: #65d4ff;
+    letter-spacing: 5px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+.redes {
+    margin: 20px;
+}
+
+.redes a {
+    color: #65d4ff;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.redes a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #8998aa;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cabecalho h1 {
+        font-size: 35px;
+    }
+
+    .destaque h2 {
+        font-size: 35px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .secao {
+        padding: 20px;
+    }
+
+    .cartoes {
+        flex-direction: column;
+    }
+
+}
